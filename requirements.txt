@@ -1,0 +1,23 @@
+# Core
+langchain
+langchain-core
+langchain-community
+langchain-anthropic
+langchain-huggingface
+langchain-text-splitters
+
+# LLM
+anthropic
+
+# Embedding & Vector DB
+sentence-transformers
+faiss-cpu
+
+# Document Loading
+pypdf
+
+# UI
+streamlit
+
+# Utils
+python-dotenv

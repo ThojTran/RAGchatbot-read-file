@@ -9,6 +9,9 @@ langchain-text-splitters
 # LLM
 anthropic
 
+# PDF processing
+pypdf
+
 # Embedding & Vector DB
 sentence-transformers
 faiss-cpu
@@ -21,3 +24,5 @@ streamlit
 
 # Utils
 python-dotenv
+
+rank-bm25

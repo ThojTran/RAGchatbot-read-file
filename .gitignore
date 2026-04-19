@@ -1,2 +1,82 @@
 __pycache__/
 .env
+.env.local
+.env.production
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+log/
+
+# Temporary files
+.tmp/
+temp/
+*.tmp
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+data/*.db
+
+# Model cache (HuggingFace, etc.)
+.cache/
+.huggingface/
+model_cache/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Docker
+docker-compose.override.yml
+.dockerignore
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (if sensitive)
+# data/private/
+# Uncomment if you have sensitive data in data folder
